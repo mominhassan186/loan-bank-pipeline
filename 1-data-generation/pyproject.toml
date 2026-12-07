@@ -1,0 +1,23 @@
+[project]
+name = "1-data-generation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Momin", email = "mominhassan186@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "faker>=40.69.0",
+    "pymongo>=4.20.2",
+]
+
+[project.scripts]
+1-data-generation = "_1_data_generation:main"
+
+[tool.uv.build-backend]
+module-name = "_1_data_generation"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"

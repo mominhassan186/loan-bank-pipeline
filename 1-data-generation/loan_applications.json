@@ -1,0 +1,25 @@
+{
+  "type": "Compass Connections",
+  "version": {
+    "$numberInt": "1"
+  },
+  "connections": [
+    {
+      "id": "c56a4f45-8668-4860-9bdd-bff2c2887c8d",
+      "lastUsed": {
+        "$date": {
+          "$numberLong": "1796645546873"
+        }
+      },
+      "favorite": {
+        "name": "loan-mongodb",
+        "color": "color1"
+      },
+      "savedConnectionType": "recent",
+      "connectionOptions": {
+        "connectionString": "mongodb://localhost:27017/",
+        "oidc": {}
+      }
+    }
+  ]
+}
