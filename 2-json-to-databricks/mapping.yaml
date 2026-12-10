@@ -1,0 +1,64 @@
+tables:
+  customers:
+    columns:
+      customer_id:
+        source: customer_id
+        type: string
+        nullable: false
+
+      full_name:
+        source: customer.full_name
+        type: string
+        nullable: true
+
+      father_name:
+        source: customer.father_name
+        type: string
+        nullable: true
+
+      cnic:
+        source: customer.cnic
+        type: string
+        nullable: true
+
+      date_of_birth:
+        source: customer.date_of_birth
+        type: date
+        nullable: true
+
+      phone_number:
+        source: customer.phone_number
+        type: string
+        nullable: true
+
+      city:
+        source: customer.city
+        type: string
+        nullable: true
+
+  loan_applications:
+    columns:
+      application_id:
+        source: application_id
+        type: string
+        nullable: false
+
+      customer_id:
+        source: customer_id
+        type: string
+        nullable: false
+
+      loan_type:
+        source: loan.loan_type
+        type: string
+        nullable: true
+
+      requested_amount:
+        source: loan.requested_amount
+        type: double
+        nullable: true
+
+      application_status:
+        source: application_status
+        type: string
+        nullable: true
