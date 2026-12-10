@@ -21,6 +21,10 @@ A two-phase data engineering project that generates synthetic bank loan data and
   - **Loan Applications** – loan and application details.
 - Removed duplicate customer records and saved both tables in Databricks.
 
+## In Simple Words:
+I am using YAML file as a cheat sheet for my python to read the file of json. YAML defines how to read the JSON data.
+Pyspark (Python code) is reading the YAML file that has all the instructions and then using that YAML instructions to read the JSON File and turning it into Stuctured Data.
+
 ## Project Outcome
 
 - 5,000 loan applications processed.
